@@ -1,0 +1,31 @@
+Package: faceR
+Title: Deep Learning Face Similarity Measurement for Lineup Research
+Version: 0.1.0
+Authors@R: 
+    person("Your", "Name", email = "your.email@example.com", role = c("aut", "cre"))
+Description: Provides tools for measuring face similarity using state-of-the-art 
+    deep learning embeddings (ArcFace, FaceNet, etc.). Designed for forensic 
+    psychology and eyewitness testimony research, enabling objective measurement 
+    of how similar foil faces are to target faces in police lineups. Uses 
+    Python's deepface library via reticulate for robust face detection, alignment, 
+    and embedding extraction.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.2.3
+Imports:
+    reticulate (>= 1.26),
+    tibble,
+    dplyr,
+    purrr,
+    ggplot2,
+    magick
+Suggests:
+    testthat (>= 3.0.0),
+    knitr,
+    rmarkdown,
+    umap
+Config/testthat/edition: 3
+VignetteBuilder: knitr
+URL: https://github.com/yourusername/faceR
+BugReports: https://github.com/yourusername/faceR/issues

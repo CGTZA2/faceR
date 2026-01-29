@@ -1,0 +1,39 @@
+# R package files
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+
+# Build artifacts
+src/*.o
+src/*.so
+src/*.dll
+*.tar.gz
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test outputs
+tests/testthat/_snaps
+
+# Test images (keep these local)
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+*.png
+*.PNG
